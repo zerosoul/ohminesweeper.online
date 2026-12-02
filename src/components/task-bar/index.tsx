@@ -132,6 +132,23 @@ const TaskBar = () => {
         <a href="https://github.com/zerosoul/ohminesweeper.online" className="mx-2" target="_blank">
           <Image alt="github icon" src={"/ms/github.png"} width={22} height={22} />
         </a>
+        <a
+          href="https://dongdongpark.com/"
+          className="group mr-2"
+          target="_blank"
+          rel="noopener"
+          title="Latest work: DongDong Park · webcam motion games for kids"
+        >
+          <span className="block animate-balloon-float group-hover:[animation-play-state:paused] motion-reduce:animate-none">
+            <Image
+              alt="DongDong Park"
+              src={"/ms/dongdongpark.png"}
+              width={22}
+              height={22}
+              className="rounded transition-transform duration-300 group-hover:scale-110"
+            />
+          </span>
+        </a>
         {/* <Feedback /> */}
         {ui == "win98" && (
           <div className="hidden md:block w-[1px] h-4 bg-gray-400 shadow shadow-gray-300"></div>
