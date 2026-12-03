@@ -39,7 +39,7 @@
     "file-saver": "^2.0.5",
     "html-to-image": "^1.11.13",
     "idb-keyval": "^6.2.1",
-    "next": "15.2.3",
+    "next": "15.2.9",
     "postcss": "8.5.3",
     "react": "19.0.0",
     "react-confetti": "^6.4.0",
